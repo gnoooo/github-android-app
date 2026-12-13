@@ -1,0 +1,6 @@
+<resources>
+    <!-- The icon's background, as Nothing's themed icons -->
+    <color name="ic_bg">#221a15</color>
+    <!-- GitHub's page background, shown before the page draws -->
+    <color name="page_bg">#ffffff</color>
+</resources>

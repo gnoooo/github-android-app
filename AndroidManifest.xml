@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- GitHub's website in an app of its own, under an icon Nothing can theme.
+     The package is the former launcher's, so the update keeps the home screen icon. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="local.github.launcher" android:versionCode="10" android:versionName="2.0">
+    <uses-sdk android:minSdkVersion="29" android:targetSdkVersion="36"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <application android:label="GitHub" android:icon="@mipmap/ic_launcher"
+        android:theme="@style/App" android:enableOnBackInvokedCallback="true">
+        <!-- One instance: reopening the app returns to the page left open -->
+        <activity android:name=".MainActivity" android:exported="true"
+            android:launchMode="singleTask"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboardHidden|density">
+            <!-- Offered to open github.com links -->
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="https" android:host="github.com"/>
+            </intent-filter>
+        </activity>
+        <!-- The home screen's icon points here, the former launcher's activity -->
+        <activity-alias android:name=".Open" android:targetActivity=".MainActivity" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+    </application>
+</manifest>
