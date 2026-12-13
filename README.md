@@ -34,11 +34,11 @@ place: this app is where those links now open, when it's installed.
 ## What it does
 
 - **Picks up where you left off**: reopening the app returns to the page left
-  open; if Android closed it meanwhile, it reopens the last page.
-- **Back works like an app's**: Back goes back a page; from the first one it
+  open. If Android closed it meanwhile, it reopens the last page.
+- **Back works like an app's**: Back goes back a page. From the first one it
   leaves the app as it is.
 - **Dark mode**: it follows the system's, without a white flash on launch.
-- **Links**: github.com links from other apps can open here (see below); other
+- **Links**: github.com links from other apps can open here (see below). Other
   sites open in your browser, as do downloads.
 - **Uploads**: files can be attached to issues, pull requests and comments.
 - **Themed icon**: a monochrome layer lets the launcher recolor the icon.
@@ -89,4 +89,8 @@ the home screen. It is also the package git-graph looks for to open its links he
 | `build.sh` | The Gradle-free build |
 
 GitHub is a trademark of GitHub, Inc. This is an unofficial project that shows
-github.com in a WebView; it isn't affiliated with or endorsed by GitHub.
+github.com in a WebView. It isn't affiliated with or endorsed by GitHub.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
